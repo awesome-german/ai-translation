@@ -87,6 +87,7 @@ Check out the [German-English Dictionary App for Scientifically-Efficient Modern
 - [fast_align](https://github.com/clab/fast_align) - Fast, unsupervised word alignment implementation.
 - [eflomal](https://github.com/robertostling/eflomal) - Efficient low-memory aligner for word alignment.
 - [awesome-align](https://github.com/neulab/awesome-align) - Neural word alignment based on multilingual BERT.
+- [Noisy Parallel Data Alignment](https://github.com/ruoyuxie/noisy_parallel_data_alignment) - Extension of awesome-align adding OCR noise simulation and structural biasing for aligning noisy low-resource parallel corpora (Findings of EACL 2023).
 - [SimAlign](https://github.com/cisnlp/simalign) - Word alignment based on static and contextualized embeddings.
 
 ### Document Alignment
